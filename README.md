@@ -14,11 +14,9 @@ On the methods side, I work on heterogeneous treatment effects and estimation in
 
 - [htebalance](https://github.com/SongeunEmilyLee/htebalance) · R package for diagnosing subgroup imbalance and comparing heterogeneous treatment effect estimates across estimators in randomized experiments
 
-<!-- Replication: keep hidden until np-measure goes public.
 **Replication**
 
-- Who Counts as a Negative Partisan? Measuring Negative Partisanship in the ANES · *Research & Politics*, forthcoming · [Dataverse](DATAVERSE_LINK)
--->
+- Who Counts as a Negative Partisan? Measuring Negative Partisanship in the ANES · *Research & Politics*, forthcoming · [Harvard Dataverse](https://doi.org/10.7910/DVN/PUCFX9)
 
 **Teaching**
 
