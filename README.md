@@ -6,25 +6,25 @@ I study how race and gender shape political opportunity in the United States: ho
 
 On the methods side, I work on measurement and on estimating heterogeneous treatment effects in experiments, especially for racial groups that are small in most samples.
 
-[Website](https://www.songeunemilylee.com) · [ORCID](https://orcid.org/0009-0006-7746-928X) · [selee4@uh.edu](mailto:selee4@uh.edu)
+[Website](https://www.songeunemilylee.com) · [Google Scholar](https://scholar.google.com/citations?user=2LZJ5U0AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0006-7746-928X) · [selee4@uh.edu](mailto:selee4@uh.edu)
 
 ---
 
-**Research software**
+#### Software
 
-- [htebalance](https://github.com/SongeunEmilyLee/htebalance) · R package for diagnosing subgroup imbalance and comparing heterogeneous treatment effect estimates across estimators in randomized experiments
+- [**htebalance**](https://github.com/SongeunEmilyLee/htebalance) — R package for diagnosing subgroup imbalance and comparing heterogeneous treatment effect estimates in randomized experiments
 
-**Replication**
+#### Replication
 
-- Who Counts as a Negative Partisan? Measuring Negative Partisanship in the ANES · *Research & Politics*, forthcoming · [Harvard Dataverse](https://doi.org/10.7910/DVN/PUCFX9)
+- [**Who Counts as a Negative Partisan?**](https://doi.org/10.7910/DVN/PUCFX9) — *Research & Politics*, forthcoming. Data and R code on Harvard Dataverse.
 
-**Data**
+#### Data
 
-- Women's Congressional Careers in the U.S. House, 1917–2024 · original dataset of every woman elected to the U.S. House · public release forthcoming
+- **Women's Congressional Careers in the U.S. House, 1917–2024** — every woman elected to the House. Release forthcoming.
 
-**Teaching**
+#### Teaching
 
-- [political-science-teaching-tools](https://github.com/SongeunEmilyLee/political-science-teaching-tools) · interactive simulations for teaching regression ([open](https://songeunemilylee.github.io/political-science-teaching-tools/))
-- [pols3316](https://github.com/SongeunEmilyLee/pols3316) · Statistics for Political Scientists (instructor)
-- [POLS6382-QuantMethods3](https://github.com/SongeunEmilyLee/POLS6382-QuantMethods3) · Maximum Likelihood Estimation lab (TA)
-- [rmarkdown-homework-template](https://github.com/SongeunEmilyLee/rmarkdown-homework-template) · R Markdown template for methods homework
+- [**political-science-teaching-tools**](https://github.com/SongeunEmilyLee/political-science-teaching-tools) — interactive OLS regression simulations ([live](https://songeunemilylee.github.io/political-science-teaching-tools/))
+- [**pols3316-statistics**](https://github.com/SongeunEmilyLee/pols3316-statistics) — Statistics for Political Scientists (instructor)
+- [**pols6382-mle-lab**](https://github.com/SongeunEmilyLee/pols6382-mle-lab) — maximum likelihood lab in R (TA)
+- [**rmarkdown-homework-template**](https://github.com/SongeunEmilyLee/rmarkdown-homework-template) — homework template for methods courses
