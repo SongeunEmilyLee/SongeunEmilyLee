@@ -1,7 +1,5 @@
 ## Songeun Emily Lee
 
-Ph.D. Candidate in Political Science · University of Houston
-
 I study political representation, with a particular focus on race and gender in the United States. My methodological interests include measurement, causal inference, experimental methods, and machine learning.
 
 ---
