@@ -18,6 +18,10 @@ On the methods side, I work on measurement and on estimating heterogeneous treat
 
 - Who Counts as a Negative Partisan? Measuring Negative Partisanship in the ANES · *Research & Politics*, forthcoming · [Harvard Dataverse](https://doi.org/10.7910/DVN/PUCFX9)
 
+**Data**
+
+- Women's Congressional Careers in the U.S. House, 1917–2024 · original dataset of every woman elected to the U.S. House · public release forthcoming
+
 **Teaching**
 
 - [political-science-teaching-tools](https://github.com/SongeunEmilyLee/political-science-teaching-tools) · interactive simulations for teaching regression ([open](https://songeunemilylee.github.io/political-science-teaching-tools/))
