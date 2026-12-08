@@ -4,8 +4,6 @@ Ph.D. Candidate in Political Science · University of Houston
 
 I study political representation, with a particular focus on race and gender in the United States. My methodological interests include measurement, causal inference, experimental methods, and machine learning.
 
-[Website](https://www.songeunemilylee.com) · [Google Scholar](https://scholar.google.com/citations?user=2LZJ5U0AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0006-7746-928X) · [selee4@uh.edu](mailto:selee4@uh.edu)
-
 ---
 
 #### Software
