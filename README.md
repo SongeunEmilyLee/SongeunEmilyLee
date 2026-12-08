@@ -1,6 +1,6 @@
 ## Songeun Emily Lee
 
-I study political representation, with a particular focus on race and gender in the United States. My methodological interests include measurement, causal inference, experimental methods, and machine learning.
+I study political representation, with a particular focus on race and gender in the United States. My methodological interests include machine learning, measurement, causal inference, and experimental methods.
 
 ---
 
